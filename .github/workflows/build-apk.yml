@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Android Project
         run: |
-          unzip -q OBITO-GATEWAY-v2.1.0-REDESIGN-SOURCE.zip
+          unzip -q OBITO-GATEWAY-v2.3.0-FULL-UI-UPDATE-SOURCE.zip
           cd ObitoMartAutoPayment
           chmod +x gradlew
 
