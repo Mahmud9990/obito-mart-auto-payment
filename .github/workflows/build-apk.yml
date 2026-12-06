@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Android Project
         run: |
-          unzip -q OBITO-MART-AUTO-PAYMENT-v1.3.1-SOURCE-FIXED.zip
+          unzip -q OBITO-MART-AUTO.zip
           cd ObitoMartAutoPayment
           chmod +x gradlew
 
