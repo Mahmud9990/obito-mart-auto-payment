@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Android Project
         run: |
-          unzip -q OBITO-GATEWAY-v3.8.1-ANIMATION-LOGO-FIX.zip
+          unzip -q OBITO-GATEWAY-v3.8.1-USER-LOGO-PRESERVE.zip
           cd ObitoMartAutoPayment
           chmod +x gradlew
 
